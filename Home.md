@@ -1,4 +1,4 @@
-`
+```
 import pygame
 
 pygame.init()
@@ -31,4 +31,4 @@ while running:  # runnig == True
 
     pygame.display.update()
 
-`
+```
